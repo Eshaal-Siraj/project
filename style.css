@@ -1,0 +1,490 @@
+/* RESET */
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* ---------------------- FIRST SECTION ---------------------- */
+.first {
+    background-image: url(assets/Background\ image\ \(1\)\ 1.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 700px;
+    padding-top: 120px;
+}
+
+/* NAVBAR */
+.nav-div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    background-image: url(assets/Blue\ Header\ background\ color.png);
+    flex-wrap: wrap;
+    padding: 15px 30px;
+}
+
+.ul-links {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.ul-links a {
+    margin: 5px;
+    font-size: 15px;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 2px solid #f7f0f0;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+#login {
+    background-color: rgb(85, 85, 204);
+}
+
+.icons {
+    display: flex;
+    gap: 10px;
+}
+
+.icons a {
+    color: white;
+    border: 2px solid #f7f0f0;
+    border-radius: 3px;
+    width: 30px;
+    height: 20px;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* HERO TEXT */
+.text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    color: white;
+    text-align: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.text img {
+    max-width: 60px;
+}
+
+.video {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.video video {
+    width: 60%;
+    max-width: 700px;
+    border-radius: 10px;
+}
+
+/* ---------------------- SECOND SECTION ---------------------- */
+#second {
+    background-image: url(assets/background-second.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 400px;
+    padding: 120px 20px 40px;
+    color: white;
+}
+
+.ourMission {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-weight: bold;
+    flex-wrap: wrap;
+}
+
+.mission {
+    width: 70%;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 30px 20px;
+    background-color: #00000016;
+    border: 2px solid #f7f0f08a;
+    border-radius: 6px;
+    backdrop-filter: blur(15px);
+    text-align: justify;
+}
+
+/* ---------------------- THIRD SECTION ---------------------- */
+#third {
+    background-image: url(assets/Background\ image\ \(1\)\ 1.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 1800px;
+    padding: 120px 20px 40px;
+    color: white;
+}
+
+.s-blur {
+    width: 70%;
+    max-width: 900px;
+    margin: auto;
+    padding: 30px 20px;
+    background-color: #00000043;
+    border: 2px solid #f7f0f08a;
+    border-radius: 6px;
+    backdrop-filter: blur(19px);
+    text-align: center;
+}
+
+.images {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.images img {
+    width: 100px;
+    max-width: 120px;
+}
+
+.box {
+    width: 60%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 40px 25px;
+    background-color: white;
+    border: 2px solid white;
+    border-radius: 20px;
+    text-align: justify;
+    color: #192e57;
+}
+
+.s-blur2 {
+    width: 60%;
+    max-width: 900px;
+    margin: auto;
+    padding: 30px 20px;
+    background-color: #d7caca43;
+    border: 2px solid #f7f0f08a;
+    border-radius: 6px;
+    backdrop-filter: blur(19px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.box1 {
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    background-image: url(assets/Blue\ Header\ background\ color.png);
+    border-radius: 15px;
+    color: white;
+    padding: 15px;
+    text-align: justify;
+    flex-wrap: wrap;
+}
+
+/* ---------------------- FOURTH SECTION ---------------------- */
+#fourth {
+    background-image: url(assets/Blue\ Header\ background\ color.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 900px;
+    padding: 120px 20px 40px;
+    color: white;
+}
+
+.bigWorld {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.bigWorld img {
+    width: 80%;
+    max-width: 800px;
+}
+
+.email {
+    width: 70%;
+    max-width: 700px;
+    margin: auto;
+    padding: 30px;
+    background-color: #5d6a86;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+}
+
+.email input {
+    width: 90%;
+    max-width: 500px;
+    height: 55px;
+    margin: 20px 0;
+    padding: 0 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(132, 130, 160);
+    color: white;
+    font-size: 16px;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+}
+
+.button button {
+    width: 120px;
+    height: 45px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(70, 70, 250);
+    color: white;
+    font-size: 16px;
+}
+footer{
+    color: white;
+    background-image: url(assets/Background\ image\ \(1\)\ 1.png);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-img{
+    border: 7px solid white;
+    border-radius: 9px;
+}
+
+/* ---------------------- RESPONSIVE ---------------------- */
+
+/* Tablets & Small Laptops */
+@media (max-width: 1200px) {
+    .mission, .s-blur, .s-blur2, .email, .box {
+        width: 80%;
+        padding: 20px;
+    }
+}
+
+/* Medium Devices */
+@media (max-width: 992px) {
+    .nav-div {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .ul-links {
+        justify-content: center;
+    }
+
+    .icons {
+        justify-content: center;
+        margin: 10px 0;
+    }
+
+    .text {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .images {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .box, .s-blur, .s-blur2, .mission {
+        width: 90%;
+    }
+
+    input {
+        width: 100%;
+    }
+}
+
+/* Small Devices / Mobiles */
+@media (max-width: 768px) {
+    .ul-links a {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .text img {
+        max-width: 50px;
+    }
+
+    .video video {
+        width: 90%;
+    }
+
+    .box {
+        padding: 25px 15px;
+    }
+
+    .mission, .s-blur, .s-blur2, .email {
+        padding: 15px;
+    }
+
+    .box1 {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .button button {
+        width: 100%;
+    }
+}
+
+/* Extra Small Devices */
+@media (max-width: 576px) {
+    .nav-div img {
+        width: 100px;
+    }
+
+    .ul-links a {
+        display: block;
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    .text {
+        font-size: 16px;
+        margin: 10px 0;
+    }
+
+    .mission, .s-blur, .s-blur2, .email, .box {
+        width: 95%;
+        padding: 10px;
+    }
+
+    input {
+        height: 50px;
+        font-size: 14px;
+    }
+
+    .button button {
+        height: 45px;
+    }
+}
+/* ------------------- EXTRA SMALL SCREENS ------------------- */
+@media (max-width: 480px) {
+
+.nav-div {
+        flex-direction: row; /* horizontal navbar */
+        flex-wrap: wrap;     /* wrap kare agar space kam ho */
+        justify-content: center;
+        align-items: center;
+        padding: 10px;
+    }
+
+    .ul-links {
+        flex-direction: row;  /* horizontal */
+        flex-wrap: wrap;      /* wrap kare */
+        width: 100%;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .ul-links li {
+        width: auto;          /* har link ka apna size */
+        text-align: center;
+    }
+
+    .ul-links a {
+        width: auto;          /* fixed width nahi, content ke hisaab se */
+        padding: 8px 12px;
+        font-size: 13px;
+        margin: 2px;
+    }
+    .icons {
+        justify-content: center;
+        margin: 10px 0 0 0;
+    }
+
+    /* HERO TEXT */
+    .text {
+        flex-direction: column;
+        margin-left: 0;
+        text-align: center;
+        font-size: 16px;
+        gap: 10px;
+        padding: 0 10px;
+    }
+
+    .text img {
+        width: 40px;
+    }
+
+    /* VIDEO */
+    .video video {
+        width: 100%;
+    }
+
+    /* MISSION SECTION */
+    .mission {
+        width: 95%;
+        padding: 20px 15px;
+        font-size: 14px;
+    }
+
+    /* THIRD SECTION BOXES */
+    .s-blur, .s-blur2 {
+        width: 95%;
+        padding: 20px 15px;
+    }
+
+    .box {
+        width: 95%;
+        padding: 25px 15px 40px;
+    }
+
+    .box1 {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 15px;
+        margin: 10px 0;
+    }
+
+    /* FOURTH SECTION */
+    .bigWorld img {
+        width: 100%;
+    }
+
+    .email {
+        width: 95%;
+        padding: 20px 15px;
+    }
+
+    input {
+        width: 95%;
+        margin: 15px 0;
+        height: 45px;
+        font-size: 14px;
+    }
+
+    button {
+        width: 100%;
+        height: 45px;
+    }
+}
